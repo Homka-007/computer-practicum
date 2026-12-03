@@ -4,8 +4,7 @@
 
 #define SIZE 35
 
-// __declspec(dllexport) указывает компилятору экспортировать функцию из DLL
-__declspec(dllexport) void run_task(void) {
+void run_task(void) {
     int A[SIZE];
     srand((unsigned int)time(NULL));
 

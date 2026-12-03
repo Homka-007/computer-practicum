@@ -5,7 +5,7 @@
 #define ROWS 9
 #define COLS 8
 
-__declspec(dllexport) void run_task(void) {
+void run_task(void) {
     int B[ROWS][COLS];
     srand((unsigned int)time(NULL));
 
