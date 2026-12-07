@@ -8,7 +8,7 @@ int main(void) {
     for (int a = 1; a*a <= K; a++) {
         if (K % a == 0) {
             int b = K / a;
-            printf("%d * %d", a, b);
+            printf("%d * %d\n", a, b);
         }
     }
 
